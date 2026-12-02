@@ -1,0 +1,7 @@
+{
+  "name": "ELDENRING",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
