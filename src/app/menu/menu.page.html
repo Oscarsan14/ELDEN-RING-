@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+  <ion-content>
+    <div class="cabecera">
+      <h1>ELDEN RING</h1>
+      
+      <div class="runas">◈ Runas: 0</div>
+    </div>
+
+    <div class="historia">
+      <h2>Historia</h2>
+
+      <p>  
+        Explora las Tierras Intermedias, derrota a los
+        semidioses y restaura el Círculo de Elden.
+      </p>
+    </div>
+
+    <div class="modos">
+      <button class="activo">Historias</button>
+      <button>Desafíos</button>
+    </div>
+
+    <!--Mundos-->
+    <div class="mundos">
+      @for (mundo of mundos; track mundo.nivel) {
+
+        <div class="mundo" [class.bloqueado]="mundo.bloqueado">
+          <img [src]="mundo.imagen" [alt]="mundo.nombre">
+
+          <div class="informacion">
+            <h2>{{ mundo.nombre }}</h2>
+            <p>Mundo {{ mundo.nivel }}</p>
+          </div>
+
+          <div class="estadisticas">
+            <p>Enemigos: 0/{{ mundo.enemigos }}</p>
+            <p>Jefes: 0/{{  mundo.jefes }}</p>
+            <p>Progreso: 0%</p>
+          </div>
+
+        </div>
+      }
+    </div>
+
+    <button class="volver">← Volver al inicio</button>
+
+  </ion-content>
+  
+</body>
+</html>

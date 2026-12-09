@@ -1,0 +1,164 @@
+ion-content {
+    --background: url('../../assets/img/FondoMenu.png') no-repeat center center / cover;
+}
+
+.cabecera {
+    position: relative;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 55px;
+    font-weight: 600;
+    color: #e8c477;
+    text-shadow: 3px 3px 5px black;
+    letter-spacing: 5px;
+    margin: 0;
+}
+
+.runas {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: #171717;
+  border: 4px double #c49a50;
+  color: #e8c477;
+  padding: 8px 20px;
+  font-family: 'VT323', monospace;
+  font-size: 26px;
+  font-weight: normal;
+  box-shadow: 4px 4px 0px #000;
+}
+
+.historia {
+    width: 90%;
+    max-width: 700px;
+    margin: 15px auto;
+    padding: 15px;
+    background-color: rgba(20, 20, 20, 0.95);
+    border: 3px solid #b8944d;
+    box-shadow: 4px 4px 0px #000;
+    color: #e9dfc6;
+    font-family: 'VT323', monospace;
+    border: 4px double #c49a50;
+    box-shadow: 4px 4px 0px #000,
+                inset 0 0 15px #000;
+}
+
+.historia h2 {
+  color: #e8c477;
+  font-size: 30px;
+  margin: 0 0 5px 0;
+}
+
+.historia p {
+  font-size: 23px;
+  margin: 0;
+  line-height: 1;
+  text-align: left;
+}
+
+.modos {
+  display: flex;
+  gap: 10px;
+  width: 90%;
+  max-width: 700px;
+  margin: 15px auto;
+}
+
+.modos button {
+  flex: 1;
+  padding: 8px;
+  font-family: 'VT323', monospace;
+  font-size: 26px;
+  background-color: #292929;
+  color: #e9dfc6;
+  border: 4px double #827c70;
+  box-shadow: 4px 4px 0px #000;
+  cursor: pointer;
+}
+
+.modos .activo {
+  background-color: #d6aa52;
+  border: 4px double #ffe2a0;
+  color: #171717;
+}
+
+.modos button:hover {
+  filter: brightness(1.2);
+}
+
+//mundos tarjetas
+.mundos {
+  width: 90%;
+  max-width: 700px;
+  margin: 15px auto;
+}
+
+.mundo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: #171717;
+  border: 4px double #c49a50;
+  box-shadow: 4px 4px 0px black;
+  font-family: 'VT323', monospace;
+  color: #e9dfc6;
+  cursor: pointer;
+}
+
+.mundo img {
+  width: 30%;
+  height: 100px;
+  object-fit: cover;
+}
+
+.informacion {
+  flex: 1;
+}
+
+.informacion h2 {
+  color: #e8c477;
+  font-size: 28px;
+  margin: 0;
+}
+
+.mundo p {
+  font-size: 20px;
+  margin: 0;
+}
+
+.estadisticas {
+  padding: 10px;
+}
+
+.mundo:hover {
+  border-color: #ffdb80;
+  background-color: #30291c;
+}
+
+.bloqueado {
+  opacity: 0.5;
+  filter: grayscale(60%);
+  cursor: not-allowed;
+}
+
+.volver {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 30px;
+  background-color: #171717;
+  border: 4px double #c49a50;
+  color: #e8c477;
+  font-family: 'VT323', monospace;
+  font-size: 26px;
+  box-shadow: 4px 4px 0px black;
+  cursor: pointer;
+}
+
+.volver:hover {
+  background-color: #30291c;
+  border-color: #ffdb80;
+}
