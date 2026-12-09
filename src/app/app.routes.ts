@@ -1,4 +1,4 @@
-import { Routes } from '@angular/router';
+import type { Routes } from '@angular/router';
 
 export const routes: Routes = [
   {
@@ -11,7 +11,7 @@ export const routes: Routes = [
     pathMatch: 'full',
   },
   {
-    path: 'menu',
+    path: 'menu/:modo',
     loadComponent: () => import('./menu/menu.page').then((m) => m.MenuPage),
   },
 ];

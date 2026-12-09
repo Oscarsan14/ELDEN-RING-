@@ -1,0 +1,55 @@
+{
+  "titulo": "SHADOW OF THE ERDTREE",
+  "fondo": "/assets/img/FondoDLC.png",
+  "descripcion": "Explora el Reino de las Sombras y descubre los secretos de Miquella.",
+  "mundos": [
+    {
+      "nombre": "Llanura de las Tumbas",
+      "imagen": "/assets/img/Llanura.png",
+      "nivel": 1,
+      "enemigos": 15,
+      "jefes": 1,
+      "bloqueado": false
+    },
+    {
+      "nombre": "Altus Sombrío",
+      "imagen": "/assets/img/AltusSombrio.png",
+      "nivel": 2,
+      "enemigos": 20,
+      "jefes": 1,
+      "bloqueado": true
+    },
+    {
+      "nombre": "Costa Cerúlea",
+      "imagen": "/assets/img/Costa.png",
+      "nivel": 3,
+      "enemigos": 25,
+      "jefes": 1,
+      "bloqueado": true
+    },
+    {
+      "nombre": "Bosque del Abismo",
+      "imagen": "/assets/img/Bosque.png",
+      "nivel": 4,
+      "enemigos": 30,
+      "jefes": 2,
+      "bloqueado": true
+    },
+    {
+      "nombre": "Ruinas de Rauh",
+      "imagen": "/assets/img/Rauh.png",
+      "nivel": 5,
+      "enemigos": 35,
+      "jefes": 2,
+      "bloqueado": true
+    },
+    {
+      "nombre": "Enir-Ilim",
+      "imagen": "/assets/img/EnirIlim.png",
+      "nivel": 6,
+      "enemigos": 40,
+      "jefes": 2,
+      "bloqueado": true
+    }
+  ]
+}
