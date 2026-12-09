@@ -1,5 +1,350 @@
-body{
-  background-image: url(/assets/img/Fondo.jpg);
+// ==================== FONDO ====================
+
+body {
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.1),
+      rgba(0, 0, 0, 0.4)
+    ),
+    url('/assets/img/Fondo.jpg');
+
   background-repeat: no-repeat;
   background-size: cover;
+  background-position: center;
+  min-height: 100dvh;
+  margin: 0;
+}
+
+ion-grid {
+  padding: 20px;
+}
+
+// ==================== TITULO ====================
+
+.titulo-juego {
+  text-align: center;
+  animation: entradaTitulo 1.2s ease-out both;
+}
+
+.titulo-juego h1 {
+  font-family: 'Jersey 10', sans-serif;
+  font-size: clamp(60px, 10vw, 150px);
+  font-weight: 400;
+  letter-spacing: 3px;
+  color: #e8c77a;
+  margin: 0;
+  line-height: 1;
+
+  -webkit-text-stroke: 10px #252525;
+  paint-order: stroke fill;
+
+  text-shadow:
+    5px 5px 0 #252525,
+    9px 9px 0 #66532c,
+    0 0 40px #000;
+}
+
+// ==================== SEPARADOR ====================
+
+.separador {
+  position: relative;
+  width: 45%;
+  height: 3px;
+  margin: 15px auto;
+
+  background: linear-gradient(
+    to right,
+    transparent,
+    #b99b57,
+    #ffe49c,
+    #b99b57,
+    transparent
+  );
+
+  box-shadow: 0 0 15px #b99b57;
+}
+
+.separador::after {
+  content: '◆';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  color: #ffe49c;
+  font-size: 20px;
+  text-shadow: 0 0 10px gold;
+}
+
+// ==================== MENU ====================
+
+.menu {
+  justify-content: center;
+  margin-top: 40px;
+  gap: 25px;
+}
+
+.menu h2 {
+  text-align: center;
+  font-family: 'Jersey 10', sans-serif;
+  font-size: clamp(20px, 2.5vw, 32px);
+  color: #e8c77a;
+  margin-bottom: 15px;
+
+  text-shadow:
+    2px 2px 0 #000,
+    0 0 10px #000;
+}
+
+// ==================== TARJETAS ====================
+
+.tarjeta {
+  position: relative;
+  background-color: #182521;
+  border: 4px double #b99b57;
+  padding: 4px;
+  cursor: pointer;
+  overflow: hidden;
+
+  box-shadow:
+    5px 5px 0 #101510,
+    0 0 20px #0008;
+
+  transition: all 0.3s ease;
+}
+
+.tarjeta img {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  display: block;
+
+  filter: brightness(0.85);
+  transition: filter 0.3s ease;
+}
+
+.tarjeta button {
+  width: 100%;
+  padding: 15px;
+
+  background: linear-gradient(
+    to bottom,
+    #354538,
+    #182521
+  );
+
+  color: #e8c77a;
+  border: none;
+  border-top: 2px solid #b99b57;
+
+  font-family: 'Jersey 10', sans-serif;
+  font-size: 26px;
+  letter-spacing: 1px;
+
+  text-shadow: 2px 2px 0 #000;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+// Efecto al pasar el raton
+
+.tarjeta:hover {
+  transform: translateY(-8px);
+  border-color: #ffe49c;
+
+  box-shadow:
+    5px 5px 0 #101510,
+    0 0 25px #d4af3780;
+}
+
+.tarjeta:hover img {
+  filter: brightness(1.15);
+}
+
+.tarjeta:hover button {
+  color: #fff0b5;
+  background: #394b35;
+}
+
+.tarjeta button:active {
+  transform: translateY(2px);
+}
+
+// ==================== PARTICULAS ====================
+
+.particulas {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.particulas span {
+  position: absolute;
+  bottom: -20px;
+
+  background: #ffe49c;
+  box-shadow:
+    0 0 5px #ffd700,
+    0 0 12px #ffd700;
+
+  animation: flotar linear infinite;
+}
+
+@for $i from 1 through 10 {
+  .particulas span:nth-child(#{$i}) {
+    left: $i * 9%;
+    width: (2 + $i % 4) * 1px;
+    height: (2 + $i % 4) * 1px;
+    animation-duration: (8 + $i) * 1s;
+    animation-delay: $i * -1.7s;
+  }
+}
+
+@keyframes flotar {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  50% {
+    transform: translate(40px, -50vh);
+  }
+
+  80% {
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: translate(100px, -110vh);
+    opacity: 0;
+  }
+}
+
+// ==================== MUSICA ====================
+
+.musica {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 10;
+
+  width: 50px;
+  height: 50px;
+
+  background: linear-gradient(
+    to bottom,
+    #354538,
+    #182521
+  );
+
+  border: 4px double #b99b57;
+  color: #e8c77a;
+  font-size: 24px;
+
+  box-shadow: 4px 4px 0 #000;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.musica:hover {
+  transform: translateY(-3px);
+  border-color: #ffe08a;
+  box-shadow: 0 0 15px #d4af37;
+}
+
+.musica:active {
+  transform: translateY(2px);
+}
+
+// ==================== VERSION ====================
+
+.version {
+  position: fixed;
+  bottom: 15px;
+  right: 20px;
+
+  font-family: 'Jersey 10', sans-serif;
+  font-size: 22px;
+  color: #e8c77a;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 0 #000;
+  opacity: 0.8;
+}
+
+// ==================== ANIMACIONES ====================
+
+.menu ion-col {
+  animation: entradaTarjeta 1s ease-out both;
+}
+
+.menu ion-col:nth-child(1) {
+  animation-delay: 0.5s;
+}
+
+.menu ion-col:nth-child(2) {
+  animation-delay: 0.8s;
+}
+
+@keyframes entradaTitulo {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes entradaTarjeta {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// ==================== RESPONSIVE ====================
+
+@media (max-width: 768px) {
+  .titulo-juego {
+    padding-top: 60px;
+  }
+
+  .titulo-juego h1 {
+    -webkit-text-stroke: 5px #252525;
+  }
+
+  .menu {
+    gap: 0;
+    margin-top: 20px;
+  }
+
+  .tarjeta button {
+    font-size: 20px;
+    padding: 10px;
+  }
+
+  .separador {
+    width: 70%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .particulas span,
+  .titulo-juego,
+  .menu ion-col {
+    animation: none;
+  }
 }

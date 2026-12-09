@@ -11,7 +11,19 @@ import { IonGrid, IonRow, IonCol, IonHeader, IonToolbar, IonTitle, IonContent } 
   imports: [IonGrid, IonRow, IonCol, IonContent, IonHeader, IonTitle, IonToolbar, CommonModule, FormsModule],
 })
 export class InicioPage implements OnInit {
-  constructor() {}
+  musica = new Audio('assets/audio/menu.mp3');
+  sonando = false;
 
-  ngOnInit() {}
+  toggleMusica() {
+    if (this.sonando) {
+      this.musica.pause();
+      this.sonando = false;
+    } else {
+      this.musica.loop = true;
+      this.musica.volume = 0.3;
+      this.musica.play();
+      this.sonando = true;
+    }
+  }
+  ngOnInit() { }
 }
