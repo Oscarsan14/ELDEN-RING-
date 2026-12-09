@@ -11,7 +11,7 @@ export const routes: Routes = [
     pathMatch: 'full',
   },
   {
-    path: 'tierras _intermedias_menu',
-    loadComponent: () => import('./tierras _intermedias_menu/tierras _intermedias_menu.page').then((m) => m.MenuPage),
+    path: 'menu',
+    loadComponent: () => import('./menu/menu.page').then((m) => m.MenuPage),
   },
 ];

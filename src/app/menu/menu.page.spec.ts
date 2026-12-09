@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { MenuPage } from './tierras _intermedias_menu.page';
+import { MenuPage } from './menu.page';
 import { beforeEach, describe, expect, it } from 'vitest';
 
 describe('MenuPage', () => {

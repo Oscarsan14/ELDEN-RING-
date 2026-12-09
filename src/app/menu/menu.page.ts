@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
-import { IonContent } from '@ionic/angular';
+import { IonContent, IonRouterLink } from '@ionic/angular';
 
 @Component({
   selector: 'app-menu',
-  templateUrl: './tierras _intermedias_menu.page.html',
-  styleUrls: ['./tierras _intermedias_menu.page.scss'],
-  imports: [IonContent],
+  templateUrl: './menu.page.html',
+  styleUrls: ['./menu.page.scss'],
+  imports: [IonContent, IonRouterLink],
 })
 export class MenuPage {
   mundos = [
