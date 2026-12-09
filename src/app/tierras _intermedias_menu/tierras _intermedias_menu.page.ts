@@ -3,8 +3,8 @@ import { IonContent } from '@ionic/angular';
 
 @Component({
   selector: 'app-menu',
-  templateUrl: './menu.page.html',
-  styleUrls: ['./menu.page.scss'],
+  templateUrl: './tierras _intermedias_menu.page.html',
+  styleUrls: ['./tierras _intermedias_menu.page.scss'],
   imports: [IonContent],
 })
 export class MenuPage {
