@@ -1,21 +1,30 @@
 ion-content {
-    --background: url('../../assets/img/FondoMenu.png') no-repeat center center / cover;
+    --background: url('/assets/img/Tierras_Intermedias/FondoMenu.png') no-repeat center center / cover;
 }
 
 .cabecera {
     position: relative;
     text-align: center;
     padding: 20px;
+    
 }
 
 h1 {
-    font-family: 'Cinzel', serif;
-    font-size: 55px;
-    font-weight: 600;
-    color: #e8c477;
-    text-shadow: 3px 3px 5px black;
-    letter-spacing: 5px;
-    margin: 0;
+  font-family: 'Jersey 10', sans-serif;
+  font-size: clamp(60px, 10vw, 80px);
+  font-weight: 200;
+  letter-spacing: 3px;
+  color: #e8c77a;
+  margin: 0;
+  line-height: 1;
+
+  -webkit-text-stroke: 10px #252525;
+  paint-order: stroke fill;
+
+  text-shadow:
+    5px 5px 0 #252525,
+    9px 9px 0 #66532c,
+    0 0 40px #000;
 }
 
 .runas {

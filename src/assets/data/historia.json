@@ -1,51 +1,51 @@
 {
   "titulo": "ELDEN RING",
-  "fondo": "/assets/img/FondoMenu.png",
+  "fondo": "/assets/img/Tierras_Intermedias/Fondo.png",
   "descripcion": "Explora las Tierras Intermedias, derrota a los semidioses y restaura el Círculo de Elden.",
   "mundos": [
     {
-      "nombre": "Necrolimbo",
-      "imagen": "/assets/img/Necrolimbo.png",
+      "nombre": "Castillo de Velo Tormentoso",
+      "imagen": "/assets/img/Tierras_Intermedias/CastilloVeloTormentoso.png",
       "nivel": 1,
       "enemigos": 10,
       "jefes": 1,
       "bloqueado": false
     },
     {
-      "nombre": "Liurnia de los Lagos",
-      "imagen": "/assets/img/Liurnia.png",
+      "nombre": "Academia de Raya Lucaria",
+      "imagen": "/assets/img/Tierras_Intermedias/AcademiaRayaLucaria.png",
       "nivel": 2,
       "enemigos": 15,
       "jefes": 1,
       "bloqueado": true
     },
     {
-      "nombre": "Caelid",
-      "imagen": "/assets/img/Caelid.png",
+      "nombre": "Leyndell, capital del reino",
+      "imagen": "/assets/img/Tierras_Intermedias/Leyndell.png",
       "nivel": 3,
       "enemigos": 20,
       "jefes": 1,
       "bloqueado": true
     },
     {
-      "nombre": "Meseta Altus",
-      "imagen": "/assets/img/Altus.png",
+      "nombre": "Picos de los Gigantes",
+      "imagen": "/assets/img/Tierras_Intermedias/Picos.png",
       "nivel": 4,
       "enemigos": 25,
       "jefes": 2,
       "bloqueado": true
     },
     {
-      "nombre": "Picos de los Gigantes",
-      "imagen": "/assets/img/Picos.png",
+      "nombre": "Farum Azula",
+      "imagen": "/assets/img/Tierras_Intermedias/Farum.png",
       "nivel": 5,
       "enemigos": 30,
       "jefes": 2,
       "bloqueado": true
     },
     {
-      "nombre": "Farum Azula",
-      "imagen": "/assets/img/Farum.png",
+      "nombre": " Árbol Hierático de Miquella",
+      "imagen": "/assets/img/Tierras_Intermedias/ArbolMiquella.png",
       "nivel": 6,
       "enemigos": 35,
       "jefes": 2,

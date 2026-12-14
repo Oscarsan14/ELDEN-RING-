@@ -1,53 +1,45 @@
 {
   "titulo": "SHADOW OF THE ERDTREE",
-  "fondo": "/assets/img/FondoDLC.png",
+  "fondo": "/assets/img/Shadow_of_The_Erdtree/Fondo.png",
   "descripcion": "Explora el Reino de las Sombras y descubre los secretos de Miquella.",
   "mundos": [
     {
-      "nombre": "Llanura de las Tumbas",
-      "imagen": "/assets/img/Llanura.png",
+      "nombre": "Belurat, asentamiento de la torre",
+      "imagen": "/assets/img/Shadow_of_The_Erdtree/Belurat.png",
       "nivel": 1,
       "enemigos": 15,
       "jefes": 1,
       "bloqueado": false
     },
     {
-      "nombre": "Altus Sombrío",
-      "imagen": "/assets/img/AltusSombrio.png",
+      "nombre": "Castillo de Ensis",
+      "imagen": "/assets/img/Shadow_of_The_Erdtree/CastilloEnsis.png",
       "nivel": 2,
       "enemigos": 20,
       "jefes": 1,
       "bloqueado": true
     },
     {
-      "nombre": "Costa Cerúlea",
-      "imagen": "/assets/img/Costa.png",
+      "nombre": "Fortaleza Sombría",
+      "imagen": "/assets/img/Shadow_of_The_Erdtree/FortalezaSombria.png",
       "nivel": 3,
       "enemigos": 25,
       "jefes": 1,
       "bloqueado": true
     },
     {
-      "nombre": "Bosque del Abismo",
-      "imagen": "/assets/img/Bosque.png",
+      "nombre": "Ruinas de Rauh",
+      "imagen": "/assets/img/Shadow_of_The_Erdtree/RuinasRauh.png",
       "nivel": 4,
       "enemigos": 30,
       "jefes": 2,
       "bloqueado": true
     },
     {
-      "nombre": "Ruinas de Rauh",
-      "imagen": "/assets/img/Rauh.png",
+      "nombre": "Enir-Ilim",
+      "imagen": "/assets/img/Shadow_of_The_Erdtree/Enir-Ilim.png",
       "nivel": 5,
       "enemigos": 35,
-      "jefes": 2,
-      "bloqueado": true
-    },
-    {
-      "nombre": "Enir-Ilim",
-      "imagen": "/assets/img/EnirIlim.png",
-      "nivel": 6,
-      "enemigos": 40,
       "jefes": 2,
       "bloqueado": true
     }

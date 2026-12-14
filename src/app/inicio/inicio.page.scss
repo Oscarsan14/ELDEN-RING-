@@ -1,57 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&display=swap');
+
 // ==================== FONDO ====================
 
-body {
+ion-content {
+  --background: #101510;
+}
+
+.pantalla {
+  position: relative;
+  min-height: 100dvh;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
   background-image:
     linear-gradient(
       to bottom,
-      rgba(0, 0, 0, 0.1),
-      rgba(0, 0, 0, 0.4)
+      rgba(0, 0, 0, 0.25),
+      rgba(0, 0, 0, 0.15),
+      rgba(0, 0, 0, 0.65)
     ),
-    url('/assets/img/Fondo.jpg');
+    url('/assets/img/FondoMenu.png');
 
-  background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
-  min-height: 100dvh;
-  margin: 0;
+  background-repeat: no-repeat;
 }
 
 ion-grid {
-  padding: 20px;
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1050px;
+  padding: 40px;
+  flex: initial;
+}
+
+// ==================== MARCO EXTERIOR ====================
+
+.marco-pantalla {
+  position: absolute;
+  inset: 12px;
+
+  border: 4px double #b99b57;
+  box-shadow:
+    inset 0 0 20px #000,
+    0 0 15px #000;
+
+  pointer-events: none;
+  z-index: 3;
 }
 
 // ==================== TITULO ====================
 
 .titulo-juego {
+  position: relative;
   text-align: center;
+  margin-bottom: 35px;
   animation: entradaTitulo 1.2s ease-out both;
 }
 
 .titulo-juego h1 {
-  font-family: 'Jersey 10', sans-serif;
-  font-size: clamp(60px, 10vw, 150px);
-  font-weight: 400;
-  letter-spacing: 3px;
+  position: relative;
+  z-index: 2;
+
+  font-family: 'Silkscreen', serif;
+  font-size: clamp(45px, 8vw, 125px);
+  font-weight: 900;
+  letter-spacing: 5px;
+  line-height: 1.2;
+
   color: #e8c77a;
   margin: 0;
-  line-height: 1;
 
-  -webkit-text-stroke: 10px #252525;
-  paint-order: stroke fill;
+  -webkit-text-stroke: 1px #8c692e;
 
   text-shadow:
-    5px 5px 0 #252525,
-    9px 9px 0 #66532c,
+    3px 4px 0 #30200e,
+    0 0 15px #d4af3760,
     0 0 40px #000;
+}
+
+// ==================== RUNA ====================
+
+.runa {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.runa span {
+  position: absolute;
+  width: 105px;
+  height: 105px;
+
+  border: 2px solid #e8c77a;
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 10px #d4af37,
+    inset 0 0 8px #d4af37;
+}
+
+.runa span:nth-child(1) {
+  top: 0;
+  left: 38px;
+}
+
+.runa span:nth-child(2) {
+  top: 50px;
+  left: 0;
+}
+
+.runa span:nth-child(3) {
+  top: 50px;
+  right: 0;
+}
+
+.runa::after {
+  content: '';
+  position: absolute;
+  top: -15px;
+  bottom: -15px;
+  left: 50%;
+  width: 2px;
+
+  background: linear-gradient(
+    transparent,
+    #ffe49c,
+    transparent
+  );
+
+  box-shadow: 0 0 10px gold;
 }
 
 // ==================== SEPARADOR ====================
 
 .separador {
   position: relative;
-  width: 45%;
-  height: 3px;
-  margin: 15px auto;
+  width: 75%;
+  height: 2px;
+  margin: 25px auto;
 
   background: linear-gradient(
     to right,
@@ -62,7 +158,7 @@ ion-grid {
     transparent
   );
 
-  box-shadow: 0 0 15px #b99b57;
+  box-shadow: 0 0 10px #b99b57;
 }
 
 .separador::after {
@@ -71,113 +167,236 @@ ion-grid {
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
+
   color: #ffe49c;
-  font-size: 20px;
-  text-shadow: 0 0 10px gold;
+  font-size: 24px;
+  text-shadow: 0 0 12px gold;
 }
 
 // ==================== MENU ====================
 
 .menu {
   justify-content: center;
-  margin-top: 40px;
-  gap: 25px;
+  margin-top: 20px;
+}
+
+.modo {
+  padding: 18px;
 }
 
 .menu h2 {
+  position: relative;
   text-align: center;
+
   font-family: 'Jersey 10', sans-serif;
-  font-size: clamp(20px, 2.5vw, 32px);
+  font-size: clamp(22px, 2.5vw, 34px);
+  font-weight: 400;
+
   color: #e8c77a;
-  margin-bottom: 15px;
+  margin: 0 0 20px;
+  padding: 10px 5px;
+
+  background: linear-gradient(
+    to right,
+    transparent,
+    #101510e8,
+    transparent
+  );
 
   text-shadow:
     2px 2px 0 #000,
     0 0 10px #000;
 }
 
+.menu h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 10%;
+  width: 80%;
+  height: 1px;
+
+  background: linear-gradient(
+    to right,
+    transparent,
+    #d4af37,
+    transparent
+  );
+}
+
 // ==================== TARJETAS ====================
 
 .tarjeta {
   position: relative;
-  background-color: #182521;
+  padding: 6px;
+
+  background: #101510;
   border: 4px double #b99b57;
-  padding: 4px;
+
   cursor: pointer;
-  overflow: hidden;
 
   box-shadow:
-    5px 5px 0 #101510,
-    0 0 20px #0008;
+    5px 5px 0 #0008,
+    0 0 25px #000b;
 
   transition: all 0.3s ease;
 }
 
 .tarjeta img {
-  width: 100%;
-  aspect-ratio: 2 / 1;
-  object-fit: cover;
   display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
 
   filter: brightness(0.85);
   transition: filter 0.3s ease;
 }
 
-.tarjeta button {
-  width: 100%;
-  padding: 15px;
+// ==================== ESQUINAS ====================
+
+.esquina {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  z-index: 3;
+
+  border-color: #ffe49c;
+  border-style: solid;
+  border-width: 0;
+
+  pointer-events: none;
+}
+
+.superior-izquierda {
+  top: -5px;
+  left: -5px;
+  border-top-width: 4px;
+  border-left-width: 4px;
+}
+
+.superior-derecha {
+  top: -5px;
+  right: -5px;
+  border-top-width: 4px;
+  border-right-width: 4px;
+}
+
+.inferior-izquierda {
+  bottom: -5px;
+  left: -5px;
+  border-bottom-width: 4px;
+  border-left-width: 4px;
+}
+
+.inferior-derecha {
+  bottom: -5px;
+  right: -5px;
+  border-bottom-width: 4px;
+  border-right-width: 4px;
+}
+
+.esquina::after {
+  content: '◆';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #e8c77a;
+  font-size: 12px;
+}
+
+// ==================== BOTONES ====================
+
+.zona-boton {
+  padding: 12px 20px;
+  border-top: 2px solid #b99b57;
 
   background: linear-gradient(
     to bottom,
-    #354538,
-    #182521
+    #24291f,
+    #0c100e
+  );
+}
+
+.tarjeta button {
+  width: 100%;
+  padding: 13px;
+
+  background: linear-gradient(
+    to bottom,
+    #343b29,
+    #151b13
   );
 
+  border: 3px double #b99b57;
   color: #e8c77a;
-  border: none;
-  border-top: 2px solid #b99b57;
 
   font-family: 'Jersey 10', sans-serif;
-  font-size: 26px;
+  font-size: 28px;
   letter-spacing: 1px;
 
   text-shadow: 2px 2px 0 #000;
   cursor: pointer;
+
   transition: all 0.3s ease;
 }
 
-// Efecto al pasar el raton
+.dlc .zona-boton {
+  background: linear-gradient(
+    to bottom,
+    #30201b,
+    #100c0b
+  );
+}
 
-.tarjeta:hover {
-  transform: translateY(-8px);
+.dlc button {
+  background: linear-gradient(
+    to bottom,
+    #402222,
+    #1b110d
+  );
+}
+
+// ==================== HOVER ====================
+
+.tarjeta:hover,
+.tarjeta:focus-within {
+  transform: translateY(-8px) scale(1.03);
   border-color: #ffe49c;
 
   box-shadow:
-    5px 5px 0 #101510,
-    0 0 25px #d4af3780;
+    0 0 15px #d4af3780,
+    0 0 35px #d4af3740;
 }
 
 .tarjeta:hover img {
-  filter: brightness(1.15);
+  filter: brightness(1.1);
 }
 
 .tarjeta:hover button {
   color: #fff0b5;
-  background: #394b35;
+  border-color: #ffe49c;
+  box-shadow: inset 0 0 15px #d4af3740;
 }
 
-.tarjeta button:active {
-  transform: translateY(2px);
+.dlc .tarjeta:hover {
+  box-shadow:
+    0 0 15px #c56c3780,
+    0 0 35px #c56c3740;
+}
+
+.tarjeta:active {
+  transform: scale(0.98);
 }
 
 // ==================== PARTICULAS ====================
 
 .particulas {
-  position: fixed;
+  position: absolute;
   inset: 0;
   overflow: hidden;
   pointer-events: none;
-  z-index: 1;
+  z-index: 4;
 }
 
 .particulas span {
@@ -185,6 +404,7 @@ ion-grid {
   bottom: -20px;
 
   background: #ffe49c;
+
   box-shadow:
     0 0 5px #ffd700,
     0 0 12px #ffd700;
@@ -192,12 +412,12 @@ ion-grid {
   animation: flotar linear infinite;
 }
 
-@for $i from 1 through 10 {
+@for $i from 1 through 20 {
   .particulas span:nth-child(#{$i}) {
-    left: $i * 9%;
-    width: (2 + $i % 4) * 1px;
-    height: (2 + $i % 4) * 1px;
-    animation-duration: (8 + $i) * 1s;
+    left: $i * 4.7%;
+    width: (2 + $i % 3) * 1px;
+    height: (2 + $i % 3) * 1px;
+    animation-duration: (7 + $i % 9) * 1s;
     animation-delay: $i * -1.7s;
   }
 }
@@ -229,18 +449,18 @@ ion-grid {
 // ==================== MUSICA ====================
 
 .musica {
-  position: fixed;
-  top: 20px;
-  right: 20px;
+  position: absolute;
+  top: 25px;
+  right: 25px;
   z-index: 10;
 
-  width: 50px;
-  height: 50px;
+  width: 55px;
+  height: 55px;
 
   background: linear-gradient(
     to bottom,
-    #354538,
-    #182521
+    #30362a,
+    #101510
   );
 
   border: 4px double #b99b57;
@@ -253,42 +473,38 @@ ion-grid {
 }
 
 .musica:hover {
-  transform: translateY(-3px);
-  border-color: #ffe08a;
+  border-color: #ffe49c;
   box-shadow: 0 0 15px #d4af37;
-}
-
-.musica:active {
-  transform: translateY(2px);
 }
 
 // ==================== VERSION ====================
 
 .version {
-  position: fixed;
-  bottom: 15px;
-  right: 20px;
+  position: absolute;
+  bottom: 25px;
+  right: 30px;
 
   font-family: 'Jersey 10', sans-serif;
   font-size: 22px;
   color: #e8c77a;
   letter-spacing: 2px;
+
   text-shadow: 2px 2px 0 #000;
-  opacity: 0.8;
+  z-index: 5;
 }
 
 // ==================== ANIMACIONES ====================
 
-.menu ion-col {
+.modo {
   animation: entradaTarjeta 1s ease-out both;
 }
 
-.menu ion-col:nth-child(1) {
-  animation-delay: 0.5s;
+.historia {
+  animation-delay: 0.4s;
 }
 
-.menu ion-col:nth-child(2) {
-  animation-delay: 0.8s;
+.dlc {
+  animation-delay: 0.7s;
 }
 
 @keyframes entradaTitulo {
@@ -318,33 +534,44 @@ ion-grid {
 // ==================== RESPONSIVE ====================
 
 @media (max-width: 768px) {
-  .titulo-juego {
-    padding-top: 60px;
+  ion-grid {
+    padding: 100px 25px 60px;
   }
 
   .titulo-juego h1 {
-    -webkit-text-stroke: 5px #252525;
+    font-size: clamp(35px, 9vw, 65px);
+    letter-spacing: 2px;
   }
 
-  .menu {
-    gap: 0;
-    margin-top: 20px;
+  .runa {
+    transform: translate(-50%, -50%) scale(0.65);
+  }
+
+  .titulo-juego {
+    margin-bottom: 10px;
+  }
+
+  .modo {
+    padding: 12px;
   }
 
   .tarjeta button {
-    font-size: 20px;
-    padding: 10px;
+    font-size: 24px;
   }
 
-  .separador {
-    width: 70%;
+  .marco-pantalla {
+    inset: 6px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .particulas span,
   .titulo-juego,
-  .menu ion-col {
+  .modo {
     animation: none;
+  }
+
+  .tarjeta {
+    transition: none;
   }
 }
