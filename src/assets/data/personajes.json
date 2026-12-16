@@ -5,30 +5,30 @@
     "personajes": [
       {
         "id": 1,
-        "nombre": "Caballero",
-        "imagen": "/assets/img/Personajes/Caballero.png",
-        "descripcion": "Guerrero resistente especializado en el combate cuerpo a cuerpo.",
+        "nombre": "Blaidd",
+        "imagen": "/assets/img/Personajes/Blaidd.png",
+        "descripcion": "Equilibrio entre ataque y defensa",
+        "vida": 120,
+        "ataque": 30,
+        "defensa": 20
+      },
+      {
+        "id": 2,
+        "nombre": "Alexander Puño De Hierro",
+        "imagen": "/assets/img/Personajes/Alexander.png",
+        "descripcion": "Gran resistencia y protección",
         "vida": 150,
         "ataque": 20,
         "defensa": 30
       },
       {
-        "id": 2,
-        "nombre": "Hechicero",
-        "imagen": "/assets/img/Personajes/Hechicero.png",
-        "descripcion": "Especialista en ataques mágicos de gran poder.",
+        "id": 3,
+        "nombre": "Ranni",
+        "imagen": "/assets/img/Personajes/Ranni.png",
+        "descripcion": "Poderosos ataques mágicos a distancia",
         "vida": 90,
         "ataque": 40,
         "defensa": 10
-      },
-      {
-        "id": 3,
-        "nombre": "Samurái",
-        "imagen": "/assets/img/Personajes/Samurai.png",
-        "descripcion": "Guerrero ágil con ataques rápidos y precisos.",
-        "vida": 120,
-        "ataque": 30,
-        "defensa": 20
       }
     ]
   },
