@@ -15,6 +15,7 @@ export class MenuPage {
   fondo = '';
   descripcion = '';
   mundos: any[] = [];
+  modo = '';
 
   private cdr = inject(ChangeDetectorRef);
   private route = inject(ActivatedRoute);
@@ -22,6 +23,7 @@ export class MenuPage {
 
   ngOnInit(): void {
     const modo = this.route.snapshot.paramMap.get('modo');
+    this.modo = modo ?? 'historia';
 
     this.http.get<any>(`/assets/data/${modo}.json`).subscribe(datos => {
       console.log(datos);

@@ -17,7 +17,7 @@
       "nivel": 2,
       "enemigos": 15,
       "jefes": 1,
-      "bloqueado": true
+      "bloqueado": false
     },
     {
       "nombre": "Leyndell, capital del reino",

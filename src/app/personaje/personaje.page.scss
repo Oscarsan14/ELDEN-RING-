@@ -1,0 +1,58 @@
+.contenedor {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #0007;
+  padding: 20px;
+}
+
+h1 {
+  font-family: 'Jersey 10', sans-serif;
+  font-size: clamp(40px, 7vw, 80px);
+  color: #e8c77a;
+  text-shadow: 4px 4px 0px #000;
+  text-align: center;
+}
+
+.personajes {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin: 30px 0;
+}
+
+.tarjeta {
+  width: 250px;
+  padding: 30px;
+  background-color: #171717;
+  border: 4px double #c49a50;
+  box-shadow: 5px 5px 0px black;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-10px);
+  border-color: #ffdb80;
+}
+
+h2 {
+  font-family: 'VT323', monospace;
+  color: #e8c477;
+  font-size: 32px;
+}
+
+p {
+  font-family: 'VT323', monospace;
+  color: #e9dfc6;
+  font-size: 24px;
+}
+
+.seleccionado {
+  border-color: #ffe49c;
+  background-color: #30291c;
+  box-shadow: 0 0 25px #c49a50;
+}

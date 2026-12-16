@@ -1,0 +1,36 @@
+<ion-content
+  [style.--background]="'url(' + fondo + ') center center / cover no-repeat'">
+
+  <div class="contenedor">
+
+    <h1>{{ titulo }}</h1>
+
+    <div class="personajes">
+
+      @for (personaje of personajes; track personaje.id) {
+
+        <div class="tarjeta"
+             [class.seleccionado]="seleccionado === personaje"
+             (click)="seleccionarPersonaje(personaje)">
+
+          <img [src]="personaje.imagen" [alt]="personaje.nombre">
+
+          <h2>{{ personaje.nombre }}</h2>
+
+          <p>{{ personaje.descripcion }}</p>
+
+          <div class="estadisticas">
+            <p>Vida: {{ personaje.vida }}</p>
+            <p>Ataque: {{ personaje.ataque }}</p>
+            <p>Defensa: {{ personaje.defensa }}</p>
+          </div>
+
+        </div>
+
+      }
+
+    </div>
+
+  </div>
+
+</ion-content>

@@ -14,4 +14,8 @@ export const routes: Routes = [
     path: 'menu/:modo',
     loadComponent: () => import('./menu/menu.page').then((m) => m.MenuPage),
   },
+  {
+    path: 'personaje',
+    loadComponent: () => import('./personaje/personaje.page').then((m) => m.PersonajePage),
+  },
 ];

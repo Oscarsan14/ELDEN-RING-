@@ -12,22 +12,23 @@
   <div class="mundos">
     @for (mundo of mundos; track mundo.nivel) {
 
-      <div class="mundo" [class.bloqueado]="mundo.bloqueado">
+    <div class="mundo" [class.bloqueado]="mundo.bloqueado" [routerLink]="mundo.bloqueado ? null : ['/personaje']"
+      [queryParams]="{ modo: modo, nivel: mundo.nivel }">
 
-        <img [src]="mundo.imagen" [alt]="mundo.nombre">
+      <img [src]="mundo.imagen" [alt]="mundo.nombre">
 
-        <div class="informacion">
-          <h2>{{ mundo.nombre }}</h2>
-          <p>Mundo {{ mundo.nivel }}</p>
-        </div>
-
-        <div class="estadisticas">
-          <p>Enemigos: 0/{{ mundo.enemigos }}</p>
-          <p>Jefes: 0/{{ mundo.jefes }}</p>
-          <p>Progreso: 0%</p>
-        </div>
-
+      <div class="informacion">
+        <h2>{{ mundo.nombre }}</h2>
+        <p>Mundo {{ mundo.nivel }}</p>
       </div>
+
+      <div class="estadisticas">
+        <p>Enemigos: 0/{{ mundo.enemigos }}</p>
+        <p>Jefes: 0/{{ mundo.jefes }}</p>
+        <p>Progreso: 0%</p>
+      </div>
+
+    </div>
 
     }
   </div>
