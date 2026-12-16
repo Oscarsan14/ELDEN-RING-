@@ -32,7 +32,7 @@
       "imagen": "/assets/img/Tierras_Intermedias/Picos.png",
       "nivel": 4,
       "enemigos": 25,
-      "jefes": 2,
+      "jefes": 1,
       "bloqueado": true
     },
     {
@@ -40,7 +40,7 @@
       "imagen": "/assets/img/Tierras_Intermedias/Farum.png",
       "nivel": 5,
       "enemigos": 30,
-      "jefes": 2,
+      "jefes": 1,
       "bloqueado": true
     },
     {
@@ -48,7 +48,7 @@
       "imagen": "/assets/img/Tierras_Intermedias/ArbolMiquella.png",
       "nivel": 6,
       "enemigos": 35,
-      "jefes": 2,
+      "jefes": 1,
       "bloqueado": true
     }
   ]

@@ -32,7 +32,7 @@
       "imagen": "/assets/img/Shadow_of_The_Erdtree/RuinasRauh.png",
       "nivel": 4,
       "enemigos": 30,
-      "jefes": 2,
+      "jefes": 1,
       "bloqueado": true
     },
     {
@@ -40,7 +40,7 @@
       "imagen": "/assets/img/Shadow_of_The_Erdtree/Enir-Ilim.png",
       "nivel": 5,
       "enemigos": 35,
-      "jefes": 2,
+      "jefes": 1,
       "bloqueado": true
     }
   ]
