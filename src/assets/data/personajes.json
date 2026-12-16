@@ -39,30 +39,30 @@
     "personajes": [
       {
         "id": 4,
-        "nombre": "Paladín",
-        "imagen": "/assets/img/Personajes/Paladin.png",
-        "descripcion": "Guerrero sagrado con una gran resistencia.",
-        "vida": 180,
-        "ataque": 25,
-        "defensa": 35
+        "nombre": "Caballera de la Aguja Leda",
+        "imagen": "/assets/img/Personajes/Leda.png",
+        "descripcion": "Equilibrio entre ataque y defensa",
+        "vida": 120,
+        "ataque": 30,
+        "defensa": 20
       },
       {
         "id": 5,
-        "nombre": "Oráculo",
-        "imagen": "/assets/img/Personajes/Oraculo.png",
-        "descripcion": "Dominador de antiguos poderes mágicos.",
-        "vida": 100,
-        "ataque": 50,
-        "defensa": 15
+        "nombre": "Melena Roja Freyja",
+        "imagen": "/assets/img/Personajes/Freyja.png",
+        "descripcion": "Gran resistencia y protección",
+        "vida": 150,
+        "ataque": 20,
+        "defensa": 30
       },
       {
         "id": 6,
-        "nombre": "Asesino",
-        "imagen": "/assets/img/Personajes/Asesino.png",
-        "descripcion": "Especialista en ataques rápidos y críticos.",
-        "vida": 130,
+        "nombre": "Sir Ansbach",
+        "imagen": "/assets/img/Personajes/SirAnsbach.png",
+        "descripcion": "Poderosos ataques mágicos a distancia",
+        "vida": 90,
         "ataque": 40,
-        "defensa": 20
+        "defensa": 10
       }
     ]
   }
